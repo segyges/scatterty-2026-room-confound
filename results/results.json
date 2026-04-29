@@ -1,0 +1,32 @@
+{
+  "with_cortisol": {
+    "include_cortisol": true,
+    "n": 35,
+    "n_on": 18,
+    "primary_rho1_full": -0.12370439114445261,
+    "primary_p_full": 0.2944,
+    "primary_rho1_oncell": 0.1310689296596377,
+    "primary_p_oncell": 0.7796,
+    "secondary_count": 1,
+    "secondary_p": 0.2,
+    "secondary_null_mean": 2.3358,
+    "secondary_null_max": 6,
+    "tertiary_r": 0.2161660192400933,
+    "tertiary_p": 0.1937
+  },
+  "without_cortisol": {
+    "include_cortisol": false,
+    "n": 35,
+    "n_on": 18,
+    "primary_rho1_full": -0.16651249455970454,
+    "primary_p_full": 0.2156,
+    "primary_rho1_oncell": -0.14024922649457475,
+    "primary_p_oncell": 0.379,
+    "secondary_count": 2,
+    "secondary_p": 0.5769,
+    "secondary_null_mean": 2.3358,
+    "secondary_null_max": 6,
+    "tertiary_r": 0.2984833874324183,
+    "tertiary_p": 0.1198
+  }
+}
